@@ -1,7 +1,6 @@
 ---
-name: cloudflare
-description: Manage Cloudflare domains, DNS records, SSL settings, zone configuration, firewall rules, tunnels, Workers, R2, Pages, Access, load balancers, and more via the Cloudflare API. Use when the user asks to set up a domain, add/edit/delete DNS records, configure SSL, check zone settings, manage Cloudflare Tunnels, configure tunnel ingress routes, manage Workers, R2 buckets, Pages deployments, Access apps, WAF rules, IP blocks, certificates, load balancers, domain registration, or audit logs.
-metadata: {"openclaw":{"primaryEnv":"CLOUDFLARE_API_TOKEN","requires":{"env":["CLOUDFLARE_API_TOKEN"],"bins":["curl","jq","openssl"]}}}
+name: cloudflare-toolkit
+description: "Manage Cloudflare domains, DNS records, SSL settings, zone configuration, firewall rules, tunnels, Workers, R2, Pages, Access, load balancers, and more via the Cloudflare API. Use when the user asks to set up a domain, add/edit/delete DNS records, configure SSL, check zone settings, manage Cloudflare Tunnels, configure tunnel ingress routes, manage Workers, R2 buckets, Pages deployments, Access apps, WAF rules, IP blocks, certificates, load balancers, domain registration, or audit logs."
 ---
 
 # Cloudflare
